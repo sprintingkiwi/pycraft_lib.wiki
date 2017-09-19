@@ -1,3 +1,3 @@
-Welcome to the pycraft_lib wiki!
+Welcome to the Pycraft library wiki!
 
 Work in progress...
